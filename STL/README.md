@@ -55,3 +55,7 @@ cout << student.first << " " << student.second;
 ## Learning status
 
 Studied STL fundamentals and common containers. Continue practicing operations and choosing the right container for a problem.
+
+## Runnable example
+
+See [`container_basics.cpp`](./container_basics.cpp) for short examples of the containers introduced above.
