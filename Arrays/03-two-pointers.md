@@ -46,3 +46,7 @@ Output:
 ## Learning status
 
 Studied the opposite-end pointer idea and dry-ran the pointer movements. This is the basic pattern; other two-pointer problems may use different movement rules.
+
+## Runnable example
+
+See [`03_two_pointers_reverse.cpp`](./03_two_pointers_reverse.cpp) for in-place reversal using pointers from opposite ends.
