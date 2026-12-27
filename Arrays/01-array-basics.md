@@ -46,3 +46,7 @@ Start at index `n - 1` and move towards `0`.
 ## Learning status
 
 Array basics and traversal have been studied. Keep practicing dry runs and implementation.
+
+## Runnable example
+
+See [`01_array_traversal.cpp`](./01_array_traversal.cpp) for forward and backward traversal.
