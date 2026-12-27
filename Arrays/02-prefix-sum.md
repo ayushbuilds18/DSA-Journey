@@ -63,3 +63,7 @@ int main() {
 ## Learning status
 
 Studied the basic idea, construction, and dry runs. More practice is needed with range queries and edge cases such as ranges beginning at index zero.
+
+## Runnable example
+
+See [`02_prefix_sum.cpp`](./02_prefix_sum.cpp) for prefix construction and an inclusive range-sum query.
