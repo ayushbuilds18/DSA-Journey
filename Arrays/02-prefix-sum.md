@@ -1,17 +1,19 @@
 # Prefix Sum — Fundamentals
 
-Prefix sum is a technique that stores cumulative sums so range-sum queries can be answered efficiently.
+Prefix Sum is a technique that stores cumulative sums so range-sum queries can be answered efficiently.
 
 ## Definition
 
-For an array `a`, define:
+For an array a, define a prefix array of size n + 1:
 
-`prefix[i] = a[0] + a[1] + ... + a[i]`
+- prefix[0] = 0
+- prefix[i + 1] = a[0] + a[1] + ... + a[i]
 
-For a range from index `l` to `r` (inclusive):
+## Inclusive Range Sum Formula
 
-- If `l == 0`, the sum is `prefix[r]`.
-- Otherwise, the sum is `prefix[r] - prefix[l - 1]`.
+For a range [left, right]:
+
+`rangeSum = prefix[right + 1] - prefix[left]`
 
 ## Example
 
@@ -19,51 +21,40 @@ Array:
 
 `a = [2, 4, 5, 1, 3]`
 
-Prefix sum:
+Prefix:
 
-`prefix = [2, 6, 11, 12, 15]`
+`prefix = [0, 2, 6, 11, 12, 15]`
 
-Sum from index `1` to index `3`:
+Query:
 
-`prefix[3] - prefix[0] = 12 - 2 = 10`
+- left = 1
+- right = 3
 
-The elements in that range are `[4, 5, 1]`, whose sum is `10`.
+`rangeSum = prefix[4] - prefix[1] = 12 - 2 = 10`
 
-## C++ implementation
+The selected elements are [4, 5, 1], whose sum is 10.
 
-```cpp
-#include <iostream>
-#include <vector>
-using namespace std;
+## Edge Cases
 
-int main() {
-    vector<int> a = {2, 4, 5, 1, 3};
-    int n = a.size();
-
-    vector<int> prefix(n);
-    prefix[0] = a[0];
-
-    for (int i = 1; i < n; i++) {
-        prefix[i] = prefix[i - 1] + a[i];
-    }
-
-    int l = 1, r = 3;
-    int rangeSum = prefix[r] - prefix[l - 1];
-
-    cout << rangeSum;
-}
-```
+- Empty array
+- Single-element array
+- Range starting at index zero
+- Range ending at the last index
+- Invalid range
+- Negative array values
 
 ## Complexity
 
-- Building the prefix array: (O(n)) time.
-- Extra space: (O(n)).
-- Each range-sum query after preprocessing: (O(1)).
+| Operation | Complexity |
+|---|---|
+| Build prefix array | O(n) |
+| Range-sum query | O(1) |
+| Extra space | O(n) |
 
-## Learning status
+## Learning Status
 
-Studied the basic idea, construction, and dry runs. More practice is needed with range queries and edge cases such as ranges beginning at index zero.
+Studied the basic construction and inclusive range queries. More practice is needed with edge cases and independent problem-solving.
 
-## Runnable example
+## Runnable Example
 
-See [`02_prefix_sum.cpp`](./02_prefix_sum.cpp) for prefix construction and an inclusive range-sum query.
+See [02_prefix_sum.cpp](./02_prefix_sum.cpp).
