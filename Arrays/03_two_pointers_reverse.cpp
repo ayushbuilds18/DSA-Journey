@@ -1,28 +1,23 @@
 #include <iostream>
-#include <vector>
 #include <utility>
-
 using namespace std;
 
-void reverseArray(vector<int>& arr) {
-    int left = 0;
-    int right = static_cast<int>(arr.size()) - 1;
+int main() {
+    int arr[] = {10, 20, 30, 40, 50};
+    int n = sizeof(arr) / sizeof(arr[0]);
 
+    int left = 0;
+    int right = n - 1;
+
+    // Move both pointers towards the centre.
     while (left < right) {
         swap(arr[left], arr[right]);
         left++;
         right--;
     }
-}
 
-int main() {
-    vector<int> arr = {10, 20, 30, 40, 50};
-
-    reverseArray(arr);
-
-    cout << "Reversed Array: ";
-    for (int value : arr) {
-        cout << value << " ";
+    for (int i = 0; i < n; i++) {
+        cout << arr[i] << " ";
     }
     cout << "\n";
 

@@ -1,55 +1,61 @@
 # C++ STL — Fundamentals and Containers
 
-The Standard Template Library provides reusable containers and algorithms in C++.
+The Standard Template Library (STL) provides reusable data structures and algorithms in C++.
 
-## Containers Covered
+## Why use STL?
 
-| Container | Purpose |
+- Saves time by providing tested, reusable implementations.
+- Helps write concise and readable code.
+- Provides containers, iterators, and algorithms.
+
+## Common containers
+
+| Container | What it is useful for |
 |---|---|
-| `vector` | Dynamic array |
+| `vector` | Dynamic array; fast indexed access |
 | `pair` | Stores two related values |
 | `stack` | Last In, First Out (LIFO) |
 | `queue` | First In, First Out (FIFO) |
 | `deque` | Double-ended queue |
-| `set` | Unique sorted values |
-| `map` | Sorted key-value pairs |
-| `unordered_set` | Hash-based unique values |
-| `unordered_map` | Hash-based key-value pairs |
+| `set` | Stores unique sorted values |
+| `map` | Stores sorted key-value pairs |
+| `unordered_set` | Stores unique values using hashing |
+| `unordered_map` | Key-value storage using hashing |
 
-## Common Complexity Reference
+## Small examples
 
-| Operation | Typical Complexity |
-|---|---|
-| vector indexed access | O(1) |
-| vector push_back | Amortized O(1) |
-| stack push/pop/top | O(1) |
-| queue push/pop/front | O(1) |
-| set search/insert | O(log n) |
-| map search/insert | O(log n) |
-| unordered_set search | Average O(1) |
-| unordered_map search | Average O(1) |
+```cpp
+#include <bits/stdc++.h>
+using namespace std;
 
-Hash-based operations are average-case O(1); worst-case performance can be slower.
+int main() {
+    vector<int> numbers = {10, 20, 30};
 
-## Important Notes
+    numbers.push_back(40);
 
-- Ordered containers maintain sorted order.
-- Unordered containers use hashing and do not guarantee sorted iteration order.
-- Include the appropriate standard headers.
-- Choose containers according to the operations required by the problem.
-
-## Runnable Example
-
-See [container_basics.cpp](./container_basics.cpp).
-
-Compile from the repository root:
-
-```bash
-g++ -std=c++17 STL/container_basics.cpp -o stl
+    for (int value : numbers) {
+        cout << value << " ";
+    }
+}
 ```
 
-## Learning Status
+A pair:
 
-STL fundamentals and common containers have been studied.
+```cpp
+pair<int, string> student = {1, "A"};
+cout << student.first << " " << student.second;
+```
 
-Continue practicing operations, complexity, and choosing the appropriate container for each problem.
+## Important reminders
+
+- Include the appropriate headers in standard C++ projects; `bits/stdc++.h` is a common convenience header on GCC, but is not part of the C++ standard.
+- Choose a container based on the operations needed.
+- Knowing a container's basic operations and their time complexity is important.
+
+## Learning status
+
+Studied STL fundamentals and common containers. Continue practicing operations and choosing the right container for a problem.
+
+## Runnable example
+
+See [`container_basics.cpp`](./container_basics.cpp) for short examples of the containers introduced above.

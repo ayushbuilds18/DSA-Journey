@@ -1,126 +1,38 @@
 # DSA Journey 🚀
 
-A personal, ongoing journey of learning Data Structures and Algorithms using C++.
+A personal, ongoing record of learning Data Structures and Algorithms in C++.
 
-This repository documents concepts, dry runs, implementations, complexity analysis, and continuous practice.
+The repository is organized by topic. Each studied topic should contain concise notes, a runnable example where useful, complexity analysis, and a clear progress status.
 
-## 🎯 Learning Goals
+## Progress tracker
 
-- Build strong problem-solving fundamentals.
-- Understand concepts before implementation.
-- Improve independent coding ability.
-- Practice common DSA patterns.
-- Maintain consistent learning progress.
-
-## 📚 Progress Overview
-
-| Topic | Coverage | Status |
+| Topic | Coverage so far | Status |
 |---|---|---|
-| STL | Containers and fundamentals | Studied; needs practice |
-| Arrays | Traversal and indexing | Studied; needs practice |
-| Prefix Sum | Construction and range queries | Studied; needs practice |
-| Two Pointers | In-place array reversal | Studied; needs practice |
+| STL fundamentals and containers | vector, pair, stack, queue, set, map; introductory examples | Studied; keep practicing |
+| Arrays | indexing and forward/backward traversal | Studied; keep practicing |
+| Prefix sums | building prefix sums and inclusive range-sum queries | Studied basics; practice edge cases |
+| Two pointers | opposite-end pointers for in-place array reversal | Studied basic pattern; practice variations |
 
-See [PROGRESS.md](PROGRESS.md) for detailed tracking.
+**Studied does not mean mastered.** The tracker reflects what has been covered in learning sessions, not a claim of independent mastery.
 
-**Studied does not mean mastered.**
+## Repository structure
 
-## 📂 Repository Structure
+- `STUDY-METHOD.md` — the concept → example → dry run → logic → implementation → complexity workflow.
+- `STL/` — STL notes and C++ container examples.
+- `Arrays/` — array traversal, prefix sums, and two-pointer examples.
 
-- `STL/` — Standard Template Library notes and examples.
-- `Arrays/` — Array traversal, prefix sums, and two-pointer examples.
-- `STUDY-METHOD.md` — Learning workflow.
-- `PROGRESS.md` — Learning progress tracker.
-- `scripts/` — Compilation helper scripts.
-- `.github/workflows/` — Automated compilation checks.
+## How to use
 
-## ⚙️ Requirements
-
-- C++17-compatible compiler.
-- GCC recommended.
-- VS Code recommended (optional).
-
-Check GCC installation:
+Compile an individual C++ example with a C++17 compiler:
 
 ```bash
-g++ --version
+g++ -std=c++17 path/to/file.cpp -o app
+./app
 ```
 
-## 💻 Compile and Run
+## Learning approach
 
-Run these commands from the repository root.
+Start with understanding and dry-running the logic. Try implementation independently, then use hints and explanations to fix gaps. Add a new topic only after it has actually been studied.
 
-### STL
-
-```bash
-g++ -std=c++17 STL/container_basics.cpp -o stl
-```
-
-### Array Traversal
-
-```bash
-g++ -std=c++17 Arrays/01_array_traversal.cpp -o arrays
-```
-
-### Prefix Sum
-
-```bash
-g++ -std=c++17 Arrays/02_prefix_sum.cpp -o prefix
-```
-
-### Two Pointers
-
-```bash
-g++ -std=c++17 Arrays/03_two_pointers_reverse.cpp -o two_pointers
-```
-
-### Run on Windows PowerShell
-
-Append `.exe` to the executable name:
-
-```powershell
-.\stl.exe
-.\arrays.exe
-.\prefix.exe
-.\two_pointers.exe
-```
-
-### Compile All Examples
-
-On Linux, macOS, Git Bash, or WSL:
-
-```bash
-bash scripts/compile-all.sh
-```
-
-## 🧠 Learning Method
-
-Every topic follows:
-
-1. Understand the concept.
-2. Study a small example.
-3. Perform a dry run.
-4. Develop the logic.
-5. Implement independently.
-6. Analyze time and auxiliary space complexity.
-7. Practice variations and edge cases.
-
-## 📈 Progress Philosophy
-
-- Add topics only after studying them.
-- Keep upcoming topics separate.
-- Record mistakes and edge cases.
-- Prioritize independent problem-solving.
-- Never confuse copied code with mastery.
-
-## 🛠️ Technology
-
-- Language: C++
-- Standard: C++17
-- Version control: Git and GitHub
-
-## 🌱 Continuous Improvement
-
-This repository is updated as new topics are learned and practiced.
-
-**One concept at a time. One problem at a time.**
+**Language:** C++  
+**Goal:** Develop strong problem-solving fundamentals through consistent practice.

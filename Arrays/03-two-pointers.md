@@ -1,49 +1,52 @@
 # Two Pointers — Basic Pattern
 
-Two Pointers is a technique that uses two indices to process a sequence efficiently.
+The two-pointer technique uses two indices to process a sequence efficiently.
 
-## Opposite-End Pattern
+A common pattern starts one pointer at the beginning and another at the end.
 
-1. Initialize left = 0.
-2. Initialize right = n - 1.
-3. Swap the elements at both positions.
-4. Increment left.
-5. Decrement right.
-6. Stop when left >= right.
+## Example: reverse an array in place
 
-## Example: Reverse an Array
+- Set `left = 0`.
+- Set `right = n - 1`.
+- Swap the elements at those positions.
+- Move `left` forward and `right` backward.
+- Stop when the pointers meet or cross.
 
-Input:
+```cpp
+#include <iostream>
+#include <algorithm>
+using namespace std;
 
-`[10, 20, 30, 40, 50]`
+int main() {
+    int arr[] = {10, 20, 30, 40, 50};
+    int left = 0;
+    int right = 4;
 
-| Step | Left | Right | Array |
-|---|---:|---:|---|
-| Initial | 0 | 4 | [10, 20, 30, 40, 50] |
-| 1 | 1 | 3 | [50, 20, 30, 40, 10] |
-| 2 | 2 | 2 | [50, 40, 30, 20, 10] |
-| Stop | 2 | 2 | [50, 40, 30, 20, 10] |
+    while (left < right) {
+        swap(arr[left], arr[right]);
+        left++;
+        right--;
+    }
+
+    for (int value : arr) {
+        cout << value << " ";
+    }
+}
+```
 
 Output:
 
-`[50, 40, 30, 20, 10]`
+`50 40 30 20 10`
 
 ## Complexity
 
-- Time: O(n)
-- Auxiliary space: O(1)
+- Time: (O(n)), because each pointer moves towards the other.
+- Extra space: (O(1)), because reversal is done in place.
 
-## Important Edge Cases
+## Learning status
 
-- Empty array
-- Single element
-- Even-sized array
-- Odd-sized array
+Studied the opposite-end pointer idea and dry-ran the pointer movements. This is the basic pattern; other two-pointer problems may use different movement rules.
 
-## Learning Status
+## Runnable example
 
-Studied opposite-end pointers and in-place reversal. Needs practice with other two-pointer variations, including sorted-array problems and pair-sum problems.
-
-## Runnable Example
-
-See [03_two_pointers_reverse.cpp](./03_two_pointers_reverse.cpp).
+See [`03_two_pointers_reverse.cpp`](./03_two_pointers_reverse.cpp) for in-place reversal using pointers from opposite ends.
