@@ -1,0 +1,17 @@
+# Compiled C++ executables and object files
+*.exe
+*.out
+*.o
+*.obj
+
+# Build directories
+build/
+cmake-build-*/
+
+# IDE files
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
